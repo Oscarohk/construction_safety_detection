@@ -1,11 +1,11 @@
 task: detect
 mode: train
-model: yolov8n.pt
+model: runs\detect\train\weights\last.pt
 data: ./data/data.yaml
 epochs: 150
 time: null
 patience: 10
-batch: 0.7
+batch: 8
 imgsz: 640
 save: true
 save_period: -1
@@ -14,7 +14,7 @@ device: '0'
 workers: 8
 project: null
 name: train
-exist_ok: false
+exist_ok: true
 pretrained: true
 optimizer: AdamW
 verbose: true
@@ -24,7 +24,7 @@ single_cls: false
 rect: false
 cos_lr: false
 close_mosaic: 10
-resume: false
+resume: runs\detect\train\weights\last.pt
 amp: false
 fraction: 1.0
 profile: false
@@ -33,7 +33,7 @@ multi_scale: 0.0
 compile: false
 overlap_mask: true
 mask_ratio: 4
-dropout: 0.3
+dropout: 0.2
 val: true
 split: val
 save_json: false
