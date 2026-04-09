@@ -1,4 +1,5 @@
 # Construction Site Safety Detection System
+<img width="2560" height="1302" alt="螢幕擷取畫面 (259)" src="https://github.com/user-attachments/assets/1b59fdf8-6578-40e1-84fe-4e0175c01098" />
 
 
 ### Overview
